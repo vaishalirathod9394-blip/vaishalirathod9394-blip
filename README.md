@@ -2,25 +2,32 @@
 
 ### 💻 Computer Science Engineering Undergraduate | Aspiring Software Engineer
 
-I am a Computer Science Engineering undergraduate at **BMS College of Engineering, Bengaluru**, passionate about software development, problem-solving, and emerging technologies.
+I am a Computer Science Engineering undergraduate at **BMS College of Engineering, Bengaluru**, passionate about technology, software development, and problem-solving. I enjoy learning new technologies, exploring innovative ideas, and building practical applications that solve real-world problems.
 
-I enjoy transforming ideas into practical applications and continuously improving my technical skills through hands-on projects, coding challenges, and learning new technologies.
+### 🛠️ Technical Skills
+- **Programming Languages:** C, C++, Java, Python
+- **Web Development:** HTML, CSS, JavaScript
+- **Databases:** SQL, MongoDB
+- **Core CS:** Data Structures & Algorithms, OOP, DBMS, OS, Computer Networks
+- **Tools & Platforms:** Git, GitHub, VS Code, AWS, UiPath
 
-### 🚀 What I'm Interested In
-- Data Structures and Algorithms
-- Full Stack Web Development
-- Java, C++, Python Programming
-- Artificial Intelligence and Machine Learning
-- Database Management Systems
-- Cloud Computing and Automation
+### 🎓 Education
+- **B.E. in Computer Science & Engineering** – BMS College of Engineering, Bengaluru
+- **Diploma in Computer Science** – Government Women's Polytechnic, Kalaburagi 
 
-### 🎯 Currently Focusing On
-- Strengthening problem-solving and DSA skills.
-- Building real-world software development projects.
-- Exploring AI/ML and modern development technologies.
-- Preparing for Software Engineering Internships and Placements.
+### 🚀 Areas of Interest
+Full Stack Development | Artificial Intelligence & Machine Learning | Cloud Computing | Software Engineering | Automation
 
-### 🌱 My Goal
-To become a skilled Software Engineer by continuously learning, building innovative solutions, and contributing to meaningful technology projects.
+### 🌱 Currently Working On
+- Improving problem-solving skills through Data Structures and Algorithms.
+- Developing practical web development and software projects.
+- Exploring AI/ML concepts and emerging technologies.
+- Strengthening my technical knowledge for software engineering internships and placements.
 
-**"Learning consistently, building passionately, and growing one project at a time."**
+### 🎯 Career Goal
+Aspiring to become a skilled Software Engineer by continuously learning, developing innovative solutions, and contributing to meaningful projects.
+
+### 🤝 Let's Connect
+I'm open to learning opportunities, technical discussions, collaborations, and software engineering internships.
+
+✨ **"Learn continuously, build confidently, and create meaningful impact through technology."**
