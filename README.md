@@ -1,16 +1,26 @@
-## Hi there 👋
+# 👋 Hi, I'm Vaishali Rathod!
 
-<!--
-**vaishalirathod9394-blip/vaishalirathod9394-blip** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Computer Science Engineering Undergraduate | Aspiring Software Engineer
 
-Here are some ideas to get you started:
+I am a Computer Science Engineering undergraduate at **BMS College of Engineering, Bengaluru**, passionate about software development, problem-solving, and emerging technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy transforming ideas into practical applications and continuously improving my technical skills through hands-on projects, coding challenges, and learning new technologies.
+
+### 🚀 What I'm Interested In
+- Data Structures and Algorithms
+- Full Stack Web Development
+- Java, C++, Python Programming
+- Artificial Intelligence and Machine Learning
+- Database Management Systems
+- Cloud Computing and Automation
+
+### 🎯 Currently Focusing On
+- Strengthening problem-solving and DSA skills.
+- Building real-world software development projects.
+- Exploring AI/ML and modern development technologies.
+- Preparing for Software Engineering Internships and Placements.
+
+### 🌱 My Goal
+To become a skilled Software Engineer by continuously learning, building innovative solutions, and contributing to meaningful technology projects.
+
+**"Learning consistently, building passionately, and growing one project at a time."**
